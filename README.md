@@ -1,120 +1,151 @@
-Rustom Trayvilla 
+
+# Rustom Trayvilla
+
 ---
 
+## 🚀 Featured Projects
 
-## 🚀 Featured Project
+### Scrolora
 
-### Global Legends Progress Tracker
+**Scrolora** is an educational mobile application designed to make everyday scrolling more productive. It delivers short, engaging educational content across science, history, technology, psychology, and other topics.
 
-**Global Legends** is a full-stack social goal-tracking application built to help users stay consistent, accountable, and motivated.
-
-The application allows users to create goals, track daily progress, view activity history, follow other users, react to activity, and compete through leaderboard-style gamification.
-
-**Project Note:**  
-Global Legends is publicly available as a portfolio project and demo application. It was built to showcase my full-stack development skills, including backend API design, authentication, database relationships, frontend routing, deployment, and production troubleshooting.
-
-
-**Tech Stack:**
-
-* Java
-* Spring Boot
-* Spring Security
-* REST APIs
-* JPA / Hibernate
-* MySQL
-* React
-* React Native / Expo
-* Axios
-* Railway
-* Git / GitHub
-* Postman
+The application is publicly available on both the Apple App Store and Google Play Store.
 
 **Main Features:**
 
-* Goal creation and progress tracking
-* Daily activity history
-* User profiles
-* Followers and social accountability
-* Reactions and activity feeds
-* Leaderboard and gamification
-* Google OAuth authentication
-* Protected routes
-* Responsive frontend UI
-* Backend API design with service and repository layers
+- Personalized content feeds
+- Interest-based content discovery
+- Interactive quizzes
+- Bookmarks and browsing history
+- Content search and filtering
+- Administrative content management platform
+- Native advertisement integration
+
+**Tech Stack:**
+
+- React Native / Expo
+- Java / Spring Boot
+- MySQL
+- Next.js
+- REST APIs
+- Railway
+- Cloudflare
+- Google AdMob
 
 ---
 
-## 💼 Current Freelance Work
+### Raffit
 
-### Grateful Living Care Services Website
+**Raffit** is a fitness coaching and workout management application designed for personal trainers, clients, and fitness organizations.
 
-I am currently working as a freelance web developer for **Grateful Living Care Services Inc.**, rebuilding their website from WordPress into a modern custom **Next.js** application.
+The application allows coaches to manage clients, create training programs, assign workouts, and monitor client progress. Clients can follow personalized training plans, record workout sessions, and track their fitness performance.
 
-**Staging Site:**
-https://tray0019-gratefulliving.vercel.app
+**Status:** Currently in development as a client project.
 
-**Work includes:**
+**Main Features:**
 
-* Building a custom Next.js website
-* Creating responsive layouts with modern UI components
-* Improving performance, accessibility, and SEO
-* Deploying staging environments through Vercel
-* Collaborating directly with the client on requirements and feedback
-* Designing service sections, founder content, multimedia areas, and contact flows
+- Coach and client account management
+- Organization and staff management
+- Custom workout creation
+- Training plan assignment and scheduling
+- Live workout logging
+- Exercise performance tracking
+- Progress visualization
+- Role-based access control
+- Google authentication
+
+**Tech Stack:**
+
+- React Native / Expo
+- Java / Spring Boot
+- MySQL
+- Flyway
+- REST APIs
+- Spring Security
+- Railway
+- Git / GitHub
 
 ---
 
-## 🧪 Previous Experience
+### Global Legends Progress Tracker
 
-### Quality Control Tester Co-op
+**Global Legends** is a full-stack social goal-tracking application designed to help users stay consistent, accountable, and motivated.
 
-**Royal Canadian Mounted Police — Government of Canada**
-May 2024 – April 2025
+The application allows users to create goals, track daily progress, view activity history, follow other users, react to activities, and compete through leaderboard-based gamification.
 
-* Executed manual and regression test cases for a federal web application
-* Logged 70+ defects in Azure DevOps with clear reproduction steps
-* Tested dashboard features, user flows, and high-priority application areas
-* Created onboarding documentation and helped support a junior QA co-op
-* Gained experience with STLC, bug tracking, regression testing, and production-focused quality assurance
+The application was previously deployed publicly and has since been migrated to a local environment.
+
+**Main Features:**
+
+- Goal creation and progress tracking
+- Daily activity history
+- User profiles
+- Followers and social accountability
+- Reactions and activity feeds
+- Leaderboard and gamification
+- Google OAuth authentication
+- Protected routes
+- Responsive frontend UI
+
+**Tech Stack:**
+
+- Java
+- Spring Boot
+- Spring Security
+- REST APIs
+- JPA / Hibernate
+- MySQL
+- React
+- React Native / Expo
+- Axios
+- Railway
+- Git / GitHub
+- Postman
+
+---
+## 🎓 Education
+
+**Algonquin College**  
+Computer Programming — Ontario College Diploma (Co-op)
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Languages:**
+**Programming Languages**  
 Java, JavaScript, SQL, HTML, CSS, Python
 
-**Backend:**
+**Backend Development**  
 Spring Boot, Spring Data JPA, Spring Security, REST APIs, OAuth 2.0
 
-**Frontend:**
+**Frontend & Mobile Development**  
 React, Next.js, React Native, Expo
 
-**Databases:**
-MySQL, Oracle, SQL Server, Hibernate / JPA
+**Databases & Database Management**  
+MySQL, Oracle, SQL Server, Hibernate / JPA, Flyway
 
-**Testing & QA:**
-Postman, JUnit, Mockito, Chrome DevTools, Manual Testing, Regression Testing
+**Software Testing & Quality Assurance**  
+Manual Testing, Regression Testing, Defect Reporting, Postman, JUnit, Mockito, Chrome DevTools, Azure DevOps
 
-**Tools & Platforms:**
-Git, GitHub, Railway, Vercel, Azure DevOps, IntelliJ IDEA, VS Code, Linux, Docker basics
+**Deployment & Infrastructure**  
+Railway, Vercel, Cloudflare, Linux, Docker (Basics)
 
----
+**Mobile Application Publishing**  
+Apple App Store Connect, Google Play Console, TestFlight, Expo EAS, Google AdMob
 
-## 📌 Other Projects
-
-* [To-Do Application](https://github.com/tray0019/To-Do-Application)
-* [Real-Time Chat App](https://github.com/tray0019/Real-Time-Chat-)
-* [Poll Vote App](https://github.com/tray0019/poll-vote-app)
+**Development Tools & Practices**  
+Git, GitHub, IntelliJ IDEA, VS Code, AI-Assisted Development, Troubleshooting, Technical Documentation
 
 ---
 
 ## 📫 Connect With Me
 
-* [LinkedIn](https://www.linkedin.com/in/rustom-trayvilla/)
-* [GitHub](https://github.com/tray0019)
+- [LinkedIn](https://www.linkedin.com/in/rustom-trayvilla/)
+- [GitHub](https://github.com/tray0019)
 
-Open to junior developer, QA/testing, application support, IT, and software-related opportunities.
+Open to opportunities in software development, quality assurance, software testing, application support, and information technology.
+
+---
 
 ## 📊 GitHub Stats
 
