@@ -1,6 +1,5 @@
 Rustom Trayvilla 
 ---
-## Portfolio: https://trayvilla-portfolio.vercel.app/
 
 
 ## 🚀 Featured Project
@@ -10,12 +9,6 @@ Rustom Trayvilla
 **Global Legends** is a full-stack social goal-tracking application built to help users stay consistent, accountable, and motivated.
 
 The application allows users to create goals, track daily progress, view activity history, follow other users, react to activity, and compete through leaderboard-style gamification.
-
-**Recruiter Project Page:**  
-https://globallegends.app/recruiters
-
-**Live App:**  
-https://globallegends.app
 
 **Project Note:**  
 Global Legends is publicly available as a portfolio project and demo application. It was built to showcase my full-stack development skills, including backend API design, authentication, database relationships, frontend routing, deployment, and production troubleshooting.
