@@ -5,34 +5,7 @@
 
 ## 🚀 Featured Projects
 
-### Scrolora
 
-**Scrolora** is an educational mobile application designed to make everyday scrolling more productive. It delivers short, engaging educational content across science, history, technology, psychology, and other topics.
-
-The application is publicly available on both the Apple App Store and Google Play Store.
-
-**Main Features:**
-
-- Personalized content feeds
-- Interest-based content discovery
-- Interactive quizzes
-- Bookmarks and browsing history
-- Content search and filtering
-- Administrative content management platform
-- Native advertisement integration
-
-**Tech Stack:**
-
-- React Native / Expo
-- Java / Spring Boot
-- MySQL
-- Next.js
-- REST APIs
-- Railway
-- Cloudflare
-- Google AdMob
-
----
 
 ### Raffit
 
@@ -64,6 +37,35 @@ The application allows coaches to manage clients, create training programs, assi
 - Spring Security
 - Railway
 - Git / GitHub
+
+---
+
+### Scrolora
+
+**Scrolora** is an educational mobile application designed to make everyday scrolling more productive. It delivers short, engaging educational content across science, history, technology, psychology, and other topics.
+
+The application is publicly available on both the Apple App Store and Google Play Store.
+
+**Main Features:**
+
+- Personalized content feeds
+- Interest-based content discovery
+- Interactive quizzes
+- Bookmarks and browsing history
+- Content search and filtering
+- Administrative content management platform
+- Native advertisement integration
+
+**Tech Stack:**
+
+- React Native / Expo
+- Java / Spring Boot
+- MySQL
+- Next.js
+- REST APIs
+- Railway
+- Cloudflare
+- Google AdMob
 
 ---
 
